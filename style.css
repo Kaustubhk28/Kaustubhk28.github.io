@@ -72,6 +72,7 @@ article li::marker { color: #8d9bb9; }
 .links { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; }
 
 .feature { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3.5rem; align-items: center; margin-top: 2.25rem; }
+.feature + .feature { margin-top: 4.5rem; }
 .feature h3 { font-size: 1.75rem; }
 .feature div > * + * { margin-top: 1rem; }
 .feature img { border: 1px solid var(--line); border-radius: 6px; }

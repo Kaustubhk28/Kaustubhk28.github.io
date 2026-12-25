@@ -158,33 +158,24 @@
         </figure>
       </article>
 
-      <div class="grid">
-        <article>
-          <figure class="plate">
-            <svg viewBox="0 0 360 220" role="img" aria-label="Lambda and a FastAPI service each write to DynamoDB, S3 and CloudWatch.">
-              <g class="lines">
-                <path data-step="1" d="M104 66 252 40"/><path data-step="1" d="M104 66 262 112"/><path data-step="1" d="M104 66 246 184"/>
-                <path data-step="2" d="M104 158 252 40"/><path data-step="2" d="M104 158 262 112"/><path data-step="2" d="M104 158 246 184"/>
-              </g>
-              <g class="stars">
-                <circle cx="104" cy="66" r="7"/><circle cx="104" cy="158" r="7"/>
-                <circle cx="252" cy="40" r="5"/><circle cx="262" cy="112" r="5"/><circle cx="246" cy="184" r="5"/>
-              </g>
-              <g class="labels">
-                <text x="14" y="28">Lambda</text><text class="sub" x="14" y="45">new readings, on a schedule</text>
-                <text x="14" y="190">FastAPI</text><text class="sub" x="14" y="207">checks and serves readings</text>
-                <text x="266" y="38">DynamoDB</text><text class="sub" x="266" y="54">recent</text>
-                <text x="276" y="110">S3</text><text class="sub" x="276" y="126">archive</text>
-                <text x="260" y="182">CloudWatch</text><text class="sub" x="260" y="198">metrics</text>
-              </g>
-            </svg>
-          </figure>
-          <h3><a href="https://github.com/Kaustubhk28/wearable-telemetry-pipeline">Wearable telemetry pipeline</a></h3>
-          <p>Simulates 20 fitness trackers and moves their readings through AWS to a dashboard. An API checks incoming readings and answers queries by device and time, and 154 automated tests run against simulated AWS services.</p>
+      <article class="feature">
+        <div>
+          <h3><a href="https://kaustubhk28.github.io/wearable-telemetry-pipeline/dashboard/">Wearable telemetry pipeline</a></h3>
+          <p>Simulates 20 fitness trackers and moves their readings through AWS to a dashboard.</p>
+          <ul>
+            <li>A Lambda function saves each device’s new reading to DynamoDB and archives it in S3. If AWS retries a run, readings are replaced instead of duplicated</li>
+            <li>A FastAPI service checks incoming readings, rejects impossible ones and answers queries by device and time</li>
+            <li>A CloudFormation template defines everything it needs in AWS, and 154 automated tests run against simulated AWS services</li>
+          </ul>
           <p class="stack">Python, FastAPI, Lambda, DynamoDB, S3, CloudWatch, CloudFormation, Docker</p>
-          <p class="links"><a href="https://kaustubhk28.github.io/wearable-telemetry-pipeline/dashboard/">Dashboard demo</a> <a href="https://github.com/Kaustubhk28/wearable-telemetry-pipeline">Code</a></p>
-        </article>
+          <p class="links"><a href="https://kaustubhk28.github.io/wearable-telemetry-pipeline/dashboard/">Open the dashboard demo</a> <a href="https://github.com/Kaustubhk28/wearable-telemetry-pipeline">Code</a></p>
+        </div>
+        <figure>
+          <img src="images/wearable-dashboard.webp" width="1240" height="1221" loading="lazy" alt="Dashboard of 20 simulated devices: 10 idle and 10 active, 5,760 readings in 24 hours, the lowest battery at 18.4%, and a chart of what the devices were doing each hour.">
+        </figure>
+      </article>
 
+      <div class="grid">
         <article>
           <figure class="plate">
             <svg viewBox="0 0 360 220" role="img" aria-label="EventBridge starts a Lambda container each morning. It reads share prices from Alpha Vantage and the subscriber list from DynamoDB, and sends the report through SES.">

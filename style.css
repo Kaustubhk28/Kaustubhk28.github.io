@@ -77,7 +77,7 @@ article li::marker { color: #8d9bb9; }
 .feature div > * + * { margin-top: 1rem; }
 .feature img { border: 1px solid var(--line); border-radius: 6px; }
 
-.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3.5rem; margin-top: 4.5rem; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3.5rem 2.5rem; margin-top: 4.5rem; }
 .grid article > * + * { margin-top: .7rem; }
 .grid article > .plate + * { margin-top: 1.4rem; }
 .plate { background: var(--tint); border-radius: 6px; overflow: hidden; }
@@ -149,6 +149,7 @@ footer .links { margin-top: 2rem; }
   .hero { padding-block: 1.75rem 3.5rem; }
   .sky { width: min(100%, 34rem); margin-inline: auto; }
   .job { grid-template-columns: minmax(0, 1fr); }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 48rem) {
   .tool text { font-size: 12.5px; }

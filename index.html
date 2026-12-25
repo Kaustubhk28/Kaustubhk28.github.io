@@ -95,10 +95,14 @@
             </tbody>
           </table>
           <dl>
-            <div><dt>Pipelines</dt><dd>Own the ETL layer for 12+ vendor and API integrations, loading 10K+ payment records a month into PostgreSQL, 99% of them cleanly.</dd></div>
-            <div><dt>AI assistant</dt><dd>Built an assistant on the Claude API that answers leadership’s questions from live reports and documents. It checks permissions, leaves out personal data and records every answer.</dd></div>
-            <div><dt>CI/CD</dt><dd>Set up version control and releases with GitHub Actions, with required tests and code review, cutting deployment errors by 95%.</dd></div>
-            <div><dt>Reporting</dt><dd>Built 15+ self-service dashboards, and helped pass a SOC 2 audit.</dd></div>
+            <div><dt>Pipelines</dt><dd>Own the ETL layer for 12+ integrations, including 10 vendor file feeds. Every file is collected, checked, cleaned and loaded into PostgreSQL the same way, with a notice when a load works or fails. It handles 10K+ payment records a month, 99% of them cleanly.</dd></div>
+            <div><dt>AI assistant</dt><dd>Built an assistant on the Claude API that answers leadership’s questions from 60 live reports and 80 documents. It compares periods, traces accounts, reconciles figures and warns when data is out of date. It checks permissions, leaves out personal data and records every answer.</dd></div>
+            <div><dt>Chatbot</dt><dd>Built the version before it, a self-hosted chatbot over 50+ policy and training documents. It searched by meaning with SBERT and by keyword with BM25, then combined the results.</dd></div>
+            <div><dt>Automation</dt><dd>Wrote a Python watchdog and gave 70 scheduled jobs the same logging. A failed or missed run now sends an email and shows up on a dashboard.</dd></div>
+            <div><dt>CI/CD</dt><dd>Set up version control and releases with GitHub Actions, with separate environments, required tests and code review. Deployment errors fell by 95%.</dd></div>
+            <div><dt>Dashboards</dt><dd>Built 15+ self-service dashboards for forecasting, payments, vendor performance and credit reporting, replacing Excel reports and one-off requests.</dd></div>
+            <div><dt>Access</dt><dd>Extended access rules across the company’s Flask dashboards, so people see only the accounts they should. Helped pass a SOC 2 audit.</dd></div>
+            <div><dt>Letters</dt><dd>Built a tool that drafts 18+ types of letter from Word templates. It has produced 1,350+ letters since June 2026.</dd></div>
           </dl>
           <p class="stack">Python, SQL, Flask, PostgreSQL, Claude API, SBERT, ChromaDB, Ollama, GitHub Actions</p>
         </div>
@@ -112,12 +116,12 @@
         <div>
           <h3>Data Analyst, <a href="https://www.keelworks.org/">KeelWorks Foundation</a></h3>
           <p class="about">KeelWorks is a nonprofit, founded in Washington state in 2008, that helps unemployed people build the skills to get into work. Its training is free, and it has supported hundreds of people since it started.</p>
-          <ul>
-            <li>Built an FAQ chatbot with FastAPI and SBERT that covers 150+ topics, cutting response times by 30%</li>
-            <li>Built an API that finds personal details in 50+ applications a month, cutting manual review by 40%</li>
-            <li>Drove 3 major releases over 8 two-week sprints, from API versioning to testing and deployment</li>
-          </ul>
-          <p class="stack">Python, FastAPI, SBERT</p>
+          <dl>
+            <div><dt>Chatbot</dt><dd>Built an FAQ chatbot with FastAPI and SBERT that covers 150+ topics. It matches questions by meaning, so people don’t need the exact words. Response times fell by 30%.</dd></div>
+            <div><dt>Applications</dt><dd>Built an API that finds personal details in 50+ applications a month, using NLTK and named entity recognition. It answers in under 200 milliseconds and cut manual review by 40%.</dd></div>
+            <div><dt>Releases</dt><dd>Drove 3 major releases over 8 two-week sprints, from API versioning to testing and deployment.</dd></div>
+          </dl>
+          <p class="stack">Python, FastAPI, SBERT, NLTK</p>
         </div>
       </article>
 
@@ -129,12 +133,12 @@
         <div>
           <h3>Data Analyst Intern, <a href="https://cos.northeastern.edu/bridge-to-science/bridge-to-calculus/">Bridge to Calculus</a></h3>
           <p class="about">Northeastern University and Boston Public Schools run this program together to prepare high school students for AP Calculus. It started in 1994, has helped hundreds of students, and now teaches physics, biology and chemistry too.</p>
-          <ul>
-            <li>Moved a 30-year dataset of 28,000+ records into a Snowflake data warehouse with a star schema</li>
-            <li>Built Tableau dashboards that forecast donations</li>
-            <li>Mentored 25 students in cleaning and analyzing data with Excel and Python; 90% earned their certificate</li>
-          </ul>
-          <p class="stack">SQL, Snowflake, Tableau</p>
+          <dl>
+            <div><dt>Data warehouse</dt><dd>Moved 30 years of program data, 28,000+ records, into a Snowflake data warehouse with a star schema and quality checks. The program used it to evaluate its work and support fundraising.</dd></div>
+            <div><dt>Dashboards</dt><dd>Built Tableau dashboards on top of Snowflake that forecast donations from past trends.</dd></div>
+            <div><dt>Teaching</dt><dd>Designed and taught hands-on lessons in Python, Excel and data visualization to 25 students from Boston public schools. 90% earned their certificate.</dd></div>
+          </dl>
+          <p class="stack">SQL, Snowflake, Tableau, Python, Excel</p>
         </div>
       </article>
 
@@ -146,11 +150,11 @@
         <div>
           <h3>Data Analyst and Trainer, <a href="https://www.robokart.com/">Robokart</a></h3>
           <p class="about">Robokart is a Mumbai company that sets up hands-on labs in schools across India, teaching robotics, electronics, drones, AI and 3D printing. It reports 10,000+ labs in 70+ cities and more than 2 million students trained since 2014.</p>
-          <ul>
-            <li>Ran Alteryx ETL workflows across 3 sources and 10,000+ student records, with 99.5% accuracy</li>
-            <li>Built Power BI dashboards to track training results</li>
-            <li>Taught Python, JavaScript and robotics to 30+ students</li>
-          </ul>
+          <dl>
+            <div><dt>Data</dt><dd>Ran Alteryx ETL workflows that brought together 10,000+ student records from 3 sources, with 99.5% accuracy.</dd></div>
+            <div><dt>Dashboards</dt><dd>Built Power BI dashboards to track training results.</dd></div>
+            <div><dt>Teaching</dt><dd>Taught robotics, Python, JavaScript and data analysis to 30+ school and college students, including how to build apps and games.</dd></div>
+          </dl>
           <p class="stack">Python, JavaScript, Alteryx, Power BI</p>
         </div>
       </article>
@@ -158,11 +162,13 @@
 
     <section class="wrap" id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Projects</h2>
+      <p class="lead">I make things for fun, to learn something new, to get over a fear, or just because I’m curious.</p>
 
       <article class="feature">
         <div>
           <h3><a href="https://interviewtempo.com">InterviewTempo</a></h3>
           <p>A website for practicing job interviews with an AI interviewer. Sign-up is by invite for now.</p>
+          <p class="why"><strong>Why I made it:</strong> I wanted to get over my own fear of interviews. Lists of questions are easy to find, but it’s harder to find someone who listens to your answer and tells you what you left out.</p>
           <ul>
             <li>Writes questions for your job, level, resume or a pasted job description, and asks a follow-up when an answer leaves something out</li>
             <li>Scores each answer with reasons quoted from what you said, and tracks which skills improve over time</li>
@@ -181,6 +187,7 @@
         <div>
           <h3><a href="https://kaustubhk28.github.io/gait-recovery/dashboard/">Gait recovery</a></h3>
           <p>Checks whether patients recovering from a leg injury are walking better, or only walking faster. It uses 75,732 real force plate recordings from a public dataset.</p>
+          <p class="why"><strong>Why I made it:</strong> My brother is a physiotherapist at VALD. Hearing about his work on a call fascinated me, so I went looking for public data I could do something with.</p>
           <ul>
             <li>Compares each patient with healthy people walking at the same pace. Of the 287 patients who looked clearly better before that correction, 40% no longer did</li>
             <li>Finds the same mistake in machine learning: a model that ranked patients above healthy people 97% of the time also called 68% of healthy slow walkers injured. Correcting for pace cut that to 22%</li>
@@ -198,6 +205,7 @@
         <div>
           <h3><a href="https://kaustubhk28.github.io/wearable-telemetry-pipeline/dashboard/">Wearable telemetry pipeline</a></h3>
           <p>Simulates 20 fitness trackers and moves their readings through AWS to a dashboard.</p>
+          <p class="why"><strong>Why I made it:</strong> I wanted to track my own vitals, using Apple Health or something like it. I couldn’t find a way to get the data, so I tested the idea on simulated readings first.</p>
           <ul>
             <li>A Lambda function saves each device’s new reading to DynamoDB and archives it in S3. If AWS retries a run, readings are replaced instead of duplicated</li>
             <li>A FastAPI service checks incoming readings, rejects impossible ones and answers queries by device and time</li>
@@ -215,6 +223,7 @@
         <div>
           <h3><a href="https://kaustubhk28.github.io/every-ball-counts/">Every Ball Counts</a></h3>
           <p>Replays any Indian Premier League cricket match since 2008 and shows each team’s chance of winning after every ball. You can also look up any batter against any bowler.</p>
+          <p class="why"><strong>Why I made it:</strong> For fun, because I love cricket. In 2024 I built a chatbot that answered questions about old matches. This replaces it, and lets you watch the match turn instead.</p>
           <ul>
             <li>Works out the score, wickets and runs needed after nearly 300,000 real balls, using SQL in DuckDB</li>
             <li>Predicts the winner as a match unfolds. Halfway through a chase it was right 80% of the time, tested on 405 matches using only earlier seasons</li>
@@ -232,10 +241,11 @@
         <div>
           <h3><a href="https://kaustubhk28.github.io/stocks-from-scratch/">Stocks from Scratch</a></h3>
           <p>Shows beginners how stocks work, using real sales and profit from 20 large companies. Tap a tricky word to see what it means.</p>
+          <p class="why"><strong>Why I made it:</strong> In 2024 I built a daily stock report to learn AWS. It was far more than a handful of readers needed, so I made it smaller and wrote it for people who are new to stocks.</p>
           <ul>
             <li>Cleans official company filings with SQL in DuckDB. Companies have used five different labels for sales, and some change old numbers years later</li>
             <li>Turns a price file you download into charts of moving averages, Bollinger Bands and RSI, without uploading it anywhere</li>
-            <li>Replaces a daily email report I ran on five AWS services in 2024. The AWS version now needs two, Lambda and S3, and runs only when I start it</li>
+            <li>Cuts the AWS version from five services to two, Lambda and S3, and runs it only when I start it</li>
           </ul>
           <p class="stack">Python, SQL, DuckDB, JavaScript, Lambda, S3, CloudFormation, GitHub Actions</p>
           <p class="links"><a href="https://kaustubhk28.github.io/stocks-from-scratch/">Open the page</a> <a href="https://github.com/Kaustubhk28/stocks-from-scratch">Code</a> <a href="https://medium.com/@khedekarskaustubh/automating-stock-market-analysis-reports-with-aws-and-python-adcc482c51a1">How I built the 2024 version</a></p>
@@ -302,26 +312,29 @@
 
     <section class="wrap" id="about" aria-labelledby="about-title">
       <h2 id="about-title">About me</h2>
-      <p class="lead">I’ve gone from mechanical engineering to data, and from Mumbai to Philadelphia. Away from the keyboard, I’m usually stargazing or photographing the night sky.</p>
+      <p class="lead">I studied mechanical engineering, got hooked on data while teaching robotics, and followed it from Mumbai to Philadelphia.</p>
       <ol class="path">
         <li>
           <h3>Mumbai</h3>
-          <p>I studied mechanical engineering here, and my first job mixed data work with teaching robotics and code.</p>
+          <p>After my bachelor’s, Robokart hired me as a data analyst and robotics trainer. I taught robotics projects and data analysis to school and college students, and that’s what got me hooked on data.</p>
         </li>
         <li>
           <h3>Boston</h3>
-          <p>I came to the US for a master’s at Northeastern, and mentored high school students while I was there.</p>
+          <p>I chose industrial engineering at Northeastern because it had a data track, with supply chain and operations research to fall back on. I never needed the backup. Data just felt right.</p>
+          <p>I analyzed data for Bridge to Calculus and taught Python, Excel and data visualization to students from Boston public schools. After graduating, I built a chatbot for KeelWorks, a nonprofit.</p>
         </li>
         <li>
           <h3>Philadelphia</h3>
-          <p>Home now. I work as a data specialist, and I’m studying for a PhD in AI.</p>
+          <p>At Starmark Financial I get to work on a bit of everything: data pipelines, automation, an AI assistant, databases, and dashboards for leadership.</p>
+          <p>I’m also doing a PhD in information technology, specializing in AI.</p>
         </li>
       </ol>
+      <p class="lesson">Moving between fields has shown me I can learn almost anything from scratch. Now I want to build things that do some good for other people and keep me growing.</p>
       <h3>When I’m not working</h3>
       <dl class="hobbies">
-        <div><dt>Sports</dt><dd>I love cricket, table tennis and badminton. Cricket even got <a href="https://kaustubhk28.github.io/every-ball-counts/">its own project</a>.</dd></div>
-        <div><dt>Outdoors</dt><dd>Hiking, cycling, and astrophotography when the sky is clear.</dd></div>
-        <div><dt>Chess</dt><dd>I blunder a lot, but I try. My rating drifts between 900 and 1100.</dd></div>
+        <div><dt>Sports</dt><dd>I’ve followed cricket since I was a kid. It got me into badminton, table tennis, volleyball, squash and soccer. I’ll try any sport, and I get very competitive.</dd></div>
+        <div><dt>Outdoors</dt><dd>Hiking and cycling. I also love astronomy and astrophotography, and want to get into both more.</dd></div>
+        <div><dt>Chess</dt><dd>I love playing, and I blunder a lot. My rating drifts between 900 and 1100, so I’m taking lessons on Duolingo.</dd></div>
         <div><dt>Japanese</dt><dd>I’m learning it. My teachers are Duolingo and anime.</dd></div>
       </dl>
     </section>

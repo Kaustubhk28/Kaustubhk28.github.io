@@ -79,6 +79,7 @@ article li::marker { color: #8d9bb9; }
 .feature + .feature { margin-top: 4.5rem; }
 .feature h3 { font-size: 1.75rem; }
 .feature div > * + * { margin-top: 1rem; }
+.why strong { font-weight: 600; }
 .feature img { border: 1px solid var(--line); border-radius: 6px; }
 
 .more-title { margin-top: 4.5rem; }
@@ -93,7 +94,6 @@ article li::marker { color: #8d9bb9; }
 .job div > * { max-width: 46rem; }
 .job .about { margin-top: .5rem; color: var(--soft); }
 .job .stack { margin-top: 1.1rem; }
-.job ul { margin-top: .75rem; }
 .change { width: 100%; margin-block: 1.5rem; border-collapse: collapse; text-align: left; }
 .change th, .change td { padding: .7rem 1rem .7rem 0; border-bottom: 1px solid var(--line); vertical-align: baseline; }
 .change thead th { padding-top: 0; color: var(--soft); font-size: .9375rem; font-weight: 400; }
@@ -133,7 +133,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .plain strong { display: block; color: var(--ink); font-weight: 600; }
 .plain + h2 { margin-top: 3rem; }
 
-#about .lead { max-width: 46rem; margin-top: 1.25rem; font-size: 1.1875rem; }
+#about .lead, #projects > .lead { max-width: 46rem; margin-top: 1.25rem; font-size: 1.1875rem; }
 #about > h3 { margin-top: 3.5rem; }
 .hobbies { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem 2.5rem; margin-top: 1rem; }
 .hobbies dd { color: var(--soft); }
@@ -144,6 +144,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .path li::after { content: ''; position: absolute; left: 0; top: 0; width: .9375rem; height: .9375rem; border-radius: 50%; background: #8ea3d0; }
 .path li:last-child::after { background: var(--link); }
 .path p { margin-top: .3rem; color: var(--soft); }
+.path p + p { margin-top: .75rem; }
+.lesson { max-width: 46rem; margin-top: 2.5rem; font-size: 1.1875rem; }
 
 footer { padding-block: 4.5rem; background: var(--night); color: #dbe3f7; }
 footer h2 { color: #fff; }

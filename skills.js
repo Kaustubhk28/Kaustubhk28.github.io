@@ -99,8 +99,6 @@
   plate.addEventListener('pointerover', (event) => { if (event.pointerType === 'mouse') show(toolAt(event)); });
   plate.addEventListener('pointerleave', (event) => { if (event.pointerType === 'mouse') show(); });
   plate.addEventListener('click', (event) => show(toolAt(event)));
-  // Links in the Experience section that light up that job's constellation.
-  for (const link of document.querySelectorAll('a[data-work]')) link.addEventListener('click', () => { picked = link.dataset.work; show(); });
   phone.addEventListener('change', draw);
   root.hidden = false;
   draw();

@@ -35,6 +35,7 @@
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
+      <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -59,8 +60,17 @@
             <label for="sky-hours">Turn the sky</label>
             <input id="sky-hours" type="range" min="-720" max="720" step="10" value="0" autocomplete="off">
           </p>
+          <p class="dial">
+            <span>Try your birthday</span>
+            <input id="sky-city" type="text" list="sky-cities" placeholder="City" aria-label="City" autocomplete="off" spellcheck="false">
+            <input id="sky-date" type="date" min="1900-01-01" max="2050-12-31" aria-label="Date" autocomplete="off">
+          </p>
+          <datalist id="sky-cities"></datalist>
+          <p class="missing" id="sky-missing" role="status" hidden></p>
+          <p id="sky-others"></p>
           <p class="aside" id="sky-name" aria-live="polite">Point at or tap a constellation to see its name.</p>
           <button class="quiet" id="sky-find" type="button">Show me one</button>
+          <button class="quiet" id="sky-now" type="button" hidden>Start over</button>
         </figcaption>
       </figure>
     </section>
@@ -305,6 +315,32 @@
         </div>
       </div>
     </section>
+
+    <section class="wrap" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <p class="lead">I’ve gone from mechanical engineering to data, and from Mumbai to Philadelphia. Away from the keyboard, I’m usually stargazing or photographing the night sky.</p>
+      <ol class="path">
+        <li>
+          <h3>Mumbai</h3>
+          <p>I studied mechanical engineering here, and my first job mixed data work with teaching robotics and code.</p>
+        </li>
+        <li>
+          <h3>Boston</h3>
+          <p>I came to the US for a master’s at Northeastern, and mentored high school students while I was there.</p>
+        </li>
+        <li>
+          <h3>Philadelphia</h3>
+          <p>Home now. I work as a data specialist, and I’m studying for a PhD in AI.</p>
+        </li>
+      </ol>
+      <h3>When I’m not working</h3>
+      <dl class="hobbies">
+        <div><dt>Sports</dt><dd>I love cricket, table tennis and badminton. Cricket even got <a href="https://github.com/Kaustubhk28/SQL-GPT">its own chatbot</a>.</dd></div>
+        <div><dt>Outdoors</dt><dd>Hiking, cycling, and astrophotography when the sky is clear.</dd></div>
+        <div><dt>Chess</dt><dd>I blunder a lot, but I try. My rating drifts between 900 and 1100.</dd></div>
+        <div><dt>Japanese</dt><dd>I’m learning it. My teachers are Duolingo and anime.</dd></div>
+      </dl>
+    </section>
   </main>
 
   <footer id="contact">
@@ -312,7 +348,6 @@
       <h2>Get in touch</h2>
       <p class="mail"><a href="mailto:khedekarskaustubh@gmail.com">khedekarskaustubh@gmail.com</a></p>
       <p>Email me if you’d like my current resume.</p>
-      <p>Away from the keyboard, I’m usually stargazing or photographing the night sky.</p>
       <p class="links">
         <a href="https://www.linkedin.com/in/kaustubhsk">LinkedIn</a>
         <a href="https://github.com/Kaustubhk28">GitHub</a>

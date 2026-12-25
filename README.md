@@ -4,7 +4,7 @@ My portfolio: [kaustubhk28.github.io](https://kaustubhk28.github.io)
 
 Plain HTML, CSS and JavaScript, with no framework, build step or tracking.
 
-The chart at the top shows the real stars above Philadelphia. `sky.js` works out where each of 1,103 stars is for the current time and draws them the way a planisphere does. I checked its positions against the US Naval Observatory's, and they agree to within half a degree.
+The chart at the top shows the real stars above Philadelphia right now, or above any of 2,728 cities on any night from 1900 to 2050. `sky.js` works out where each of 1,289 stars, the Moon and five planets is, and draws them the way a planisphere does. The stars agree with the US Naval Observatory's positions to within half a degree, and the Moon and planets agree with NASA's to within a third of a degree.
 
 | File | What it is |
 | --- | --- |
@@ -12,6 +12,7 @@ The chart at the top shows the real stars above Philadelphia. `sky.js` works out
 | `style.css` | The design |
 | `sky.js` | The star chart |
 | `stars.js` | Star positions, brightness and colour, and the constellations |
+| `cities.js` | Cities and their time zones, loaded only when someone picks one |
 | `skills.js` | The skills map. To add a tool or project, edit `WORK` and `PLACES` at the top |
 | `flow.js` | The data moving through the pipeline diagrams |
 

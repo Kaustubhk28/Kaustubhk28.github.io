@@ -18,7 +18,7 @@
     "Gait recovery": ["Python", "SQL", "dbt", "PostgreSQL", "scikit-learn", "Docker", "GitHub Actions"],
     "Wearable pipeline": ["Python", "FastAPI", "Lambda", "DynamoDB", "S3", "CloudWatch", "Docker"],
     "Stock report": ["Python", "Lambda", "EventBridge", "SES", "DynamoDB", "Docker"],
-    "Every Ball Counts": ["Python", "SQL", "DuckDB", "scikit-learn", "GitHub Actions"],
+    "Every Ball Counts": ["Python", "SQL", "DuckDB", "scikit-learn", "JavaScript", "GitHub Actions"],
     "OTT database": ["SQL", "SQL Server", "Tableau"],
   };
 

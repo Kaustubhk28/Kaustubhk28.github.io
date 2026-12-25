@@ -212,6 +212,23 @@
         </figure>
       </article>
 
+      <article class="feature">
+        <div>
+          <h3><a href="https://kaustubhk28.github.io/every-ball-counts/">Every Ball Counts</a></h3>
+          <p>Replays any Indian Premier League cricket match since 2008 and shows each team’s chance of winning after every ball. You can also look up any batter against any bowler.</p>
+          <ul>
+            <li>Works out the score, wickets and runs needed after nearly 300,000 real balls, using SQL in DuckDB</li>
+            <li>Predicts the winner as a match unfolds. Halfway through a chase it was right 80% of the time, tested on 405 matches using only earlier seasons</li>
+            <li>Fetches new matches every morning during the season with GitHub Actions, and only updates the page if every test passes</li>
+          </ul>
+          <p class="stack">Python, SQL, DuckDB, scikit-learn, JavaScript, GitHub Actions</p>
+          <p class="links"><a href="https://kaustubhk28.github.io/every-ball-counts/">Replay a match</a> <a href="https://github.com/Kaustubhk28/every-ball-counts">Code</a></p>
+        </div>
+        <figure>
+          <img src="images/every-ball-counts.webp" width="1240" height="1032" loading="lazy" alt="Kolkata’s chance of winning against Gujarat in 2023. It falls to almost nothing with one over left, then jumps to a win as Rinku Singh hits five sixes in a row.">
+        </figure>
+      </article>
+
       <div class="grid">
         <article>
           <figure class="plate">
@@ -236,30 +253,6 @@
           <p>Emails subscribers a daily report on 20 large companies, with trends from 7 days to 5 years, moving averages, RSI and Bollinger Bands. It marks each stock as bullish, bearish or stable.</p>
           <p class="stack">Python, Lambda, ECR, EventBridge, SES, DynamoDB, Docker</p>
           <p class="links"><a href="https://github.com/Kaustubhk28/Stock-Market-Analysis">Code</a> <a href="https://medium.com/@khedekarskaustubh/automating-stock-market-analysis-reports-with-aws-and-python-adcc482c51a1">How I built it</a></p>
-        </article>
-
-        <article>
-          <figure class="plate">
-            <svg viewBox="0 0 360 220" role="img" aria-label="Cricsheet’s match files go into DuckDB, where SQL works out the state of play. A scikit-learn model gives the chance of winning, and GitHub Actions publishes the page.">
-              <g class="lines">
-                <path data-step="1" d="M44 74 136 142"/><path data-step="2" d="M136 142 226 70"/><path data-step="3" d="M226 70 314 144"/>
-              </g>
-              <g class="stars">
-                <circle cx="136" cy="142" r="7"/><circle cx="226" cy="70" r="7"/>
-                <circle cx="44" cy="74" r="5"/><circle cx="314" cy="144" r="5"/>
-              </g>
-              <g class="labels">
-                <text x="14" y="38">Cricsheet</text><text class="sub" x="14" y="55">every ball bowled</text>
-                <text x="136" y="170" class="mid">DuckDB</text><text class="sub mid" x="136" y="187">SQL tracks the score</text>
-                <text x="226" y="34" class="mid">scikit-learn</text><text class="sub mid" x="226" y="51">who’s likely to win</text>
-                <text x="346" y="172" class="end">GitHub Actions</text><text class="sub end" x="346" y="189">updates the page</text>
-              </g>
-            </svg>
-          </figure>
-          <h3><a href="https://kaustubhk28.github.io/every-ball-counts/">Every Ball Counts</a></h3>
-          <p>Replays any Indian Premier League cricket match since 2008 and shows each team’s chance of winning after every ball. Halfway through a chase, the model picked the right winner 80% of the time in seasons it hadn’t seen.</p>
-          <p class="stack">Python, SQL, DuckDB, scikit-learn, GitHub Actions</p>
-          <p class="links"><a href="https://kaustubhk28.github.io/every-ball-counts/">Replay a match</a> <a href="https://github.com/Kaustubhk28/every-ball-counts">Code</a></p>
         </article>
 
         <article>

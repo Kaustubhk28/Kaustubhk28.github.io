@@ -100,7 +100,16 @@ article li::marker { color: #8d9bb9; }
 .job { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: .5rem 3rem; margin-top: 3rem; }
 .job .when { padding-top: .2rem; color: var(--soft); }
 .job div > * { max-width: 46rem; }
+.job .about { margin-top: .5rem; color: var(--soft); }
+.job .stack { margin-top: 1.1rem; }
+.job .links { margin-top: .35rem; }
 .job ul { margin-top: .75rem; }
+.change { width: 100%; margin-block: 1.5rem; border-collapse: collapse; text-align: left; }
+.change th, .change td { padding: .7rem 1rem .7rem 0; border-bottom: 1px solid var(--line); vertical-align: baseline; }
+.change thead th { padding-top: 0; color: var(--soft); font-size: .9375rem; font-weight: 400; }
+.change tbody th { font-weight: 400; }
+.change td { color: var(--soft); }
+.change td:last-child { padding-right: 0; color: var(--ink); font: 600 1.25rem/1.3 var(--display); }
 .job dl { display: grid; gap: .8rem; margin-top: 1rem; }
 .job dl div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0 1rem; }
 dt { font-weight: 600; }
@@ -160,6 +169,11 @@ footer .links { margin-top: 2rem; }
   main > section:not(.hero) { padding-block: 3.25rem; }
   .grid { grid-template-columns: minmax(0, 1fr); gap: 3rem; margin-top: 3.5rem; }
   .more li, .job dl div, .skills div { grid-template-columns: minmax(0, 1fr); }
+  .change thead th:first-child { display: none; }
+  .change thead th { padding: 0; border: 0; }
+  .change tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 1rem; padding-block: .75rem; border-bottom: 1px solid var(--line); }
+  .change tbody th, .change td { padding: 0; border: 0; }
+  .change tbody th { grid-column: 1 / -1; color: var(--ink); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

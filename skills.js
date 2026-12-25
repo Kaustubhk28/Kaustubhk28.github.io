@@ -5,8 +5,8 @@
 
   // Where each tool sits, as [x, y], on a wide screen and on a phone.
   const PLACES = {
-    wide: { width: 1080, height: 450, at: {"Alteryx": [44, 50], "ChromaDB": [404, 406], "Claude API": [891, 396], "CloudWatch": [56, 163], "Docker": [364, 155], "DynamoDB": [148, 325], "EventBridge": [121, 402], "FastAPI": [456, 46], "Flask": [1043, 345], "GitHub Actions": [670, 211], "JavaScript": [252, 40], "Lambda": [232, 252], "Ollama": [1039, 410], "PostgreSQL": [799, 356], "Power BI": [132, 56], "Python": [465, 115], "React": [592, 410], "Redis": [711, 402], "S3": [25, 255], "SBERT": [444, 260], "SES": [29, 410], "SQL": [828, 56], "SQL Server": [1024, 207], "Snowflake": [925, 30], "DuckDB": [659, 50], "Tableau": [846, 114], "dbt": [764, 262], "scikit-learn": [566, 300]} },
-    tall: { width: 350, height: 640, at: {"Alteryx": [214, 587], "ChromaDB": [305, 502], "Claude API": [64, 56], "CloudWatch": [182, 123], "Docker": [179, 302], "DynamoDB": [222, 245], "EventBridge": [294, 152], "FastAPI": [227, 378], "Flask": [316, 602], "GitHub Actions": [164, 26], "JavaScript": [195, 520], "Lambda": [277, 198], "Ollama": [312, 556], "PostgreSQL": [52, 101], "Power BI": [144, 602], "Python": [164, 356], "React": [58, 166], "Redis": [250, 26], "S3": [189, 178], "SBERT": [152, 404], "SES": [322, 93], "SQL": [43, 460], "SQL Server": [52, 577], "Snowflake": [48, 410], "DuckDB": [48, 281], "Tableau": [42, 512], "dbt": [134, 212], "scikit-learn": [246, 446]} },
+    wide: { width: 1080, height: 450, at: {"Alteryx": [44, 50], "ChromaDB": [404, 406], "Claude API": [891, 396], "CloudWatch": [56, 163], "Docker": [364, 155], "DynamoDB": [148, 325], "EventBridge": [121, 402], "FastAPI": [456, 46], "Flask": [1043, 345], "GitHub Actions": [670, 211], "JavaScript": [252, 40], "Lambda": [232, 252], "Ollama": [1039, 410], "PostgreSQL": [799, 356], "Power BI": [132, 56], "Python": [465, 115], "React": [592, 410], "Redis": [711, 402], "S3": [25, 255], "SBERT": [444, 260], "SQL": [828, 56], "SQL Server": [1024, 207], "Snowflake": [925, 30], "DuckDB": [659, 50], "Tableau": [846, 114], "dbt": [764, 262], "scikit-learn": [566, 300]} },
+    tall: { width: 350, height: 640, at: {"Alteryx": [214, 587], "ChromaDB": [305, 502], "Claude API": [64, 56], "CloudWatch": [182, 123], "Docker": [179, 302], "DynamoDB": [222, 245], "EventBridge": [294, 152], "FastAPI": [227, 378], "Flask": [316, 602], "GitHub Actions": [164, 26], "JavaScript": [195, 520], "Lambda": [277, 198], "Ollama": [312, 556], "PostgreSQL": [52, 101], "Power BI": [144, 602], "Python": [164, 356], "React": [58, 166], "Redis": [250, 26], "S3": [189, 178], "SBERT": [152, 404], "SQL": [43, 460], "SQL Server": [52, 577], "Snowflake": [48, 410], "DuckDB": [48, 281], "Tableau": [42, 512], "dbt": [134, 212], "scikit-learn": [246, 446]} },
   };
 
   const WORK = {
@@ -16,9 +16,9 @@
     "Robokart": ["Python", "JavaScript", "Alteryx", "Power BI"],
     "InterviewTempo": ["Python", "FastAPI", "PostgreSQL", "Redis", "React", "Docker", "GitHub Actions", "Claude API"],
     "Gait recovery": ["Python", "SQL", "dbt", "PostgreSQL", "scikit-learn", "Docker", "GitHub Actions"],
-    "Wearable pipeline": ["Python", "FastAPI", "Lambda", "DynamoDB", "S3", "CloudWatch", "Docker"],
-    "Stock report": ["Python", "Lambda", "EventBridge", "SES", "DynamoDB", "Docker"],
+    "Wearable pipeline": ["Python", "FastAPI", "Lambda", "EventBridge", "DynamoDB", "S3", "CloudWatch", "Docker"],
     "Every Ball Counts": ["Python", "SQL", "DuckDB", "scikit-learn", "JavaScript", "GitHub Actions"],
+    "Stocks from Scratch": ["Python", "SQL", "DuckDB", "JavaScript", "Lambda", "S3", "GitHub Actions"],
     "OTT database": ["SQL", "SQL Server", "Tableau"],
   };
 

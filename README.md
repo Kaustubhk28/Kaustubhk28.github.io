@@ -14,7 +14,6 @@ The chart at the top shows the real stars above Philadelphia right now, or above
 | `stars.js` | Star positions, brightness and colour, and the constellations |
 | `cities.js` | Cities and their time zones, loaded only when someone picks one |
 | `skills.js` | The skills map. To add a tool or project, edit `WORK` and `PLACES` at the top |
-| `flow.js` | The data moving through the pipeline diagrams |
 
 To run it, start a web server in this folder and open http://localhost:8000:
 

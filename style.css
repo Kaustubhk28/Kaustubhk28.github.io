@@ -81,21 +81,6 @@ article li::marker { color: #8d9bb9; }
 .feature div > * + * { margin-top: 1rem; }
 .feature img { border: 1px solid var(--line); border-radius: 6px; }
 
-.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3.5rem 2.5rem; margin-top: 4.5rem; }
-.grid article > * + * { margin-top: .7rem; }
-.grid article > .plate + * { margin-top: 1.4rem; }
-.plate { background: var(--tint); border-radius: 6px; overflow: hidden; }
-.plate svg { width: 100%; }
-.photo { display: grid; align-items: center; aspect-ratio: 360 / 220; background: #000; }
-.photo img { width: 100%; }
-.lines { fill: none; stroke: #8ea3d0; stroke-width: 1.25; }
-.stars { fill: var(--night); stroke: var(--tint); stroke-width: 4; }
-.record { fill: #e08a1e; stroke: var(--tint); stroke-width: 1.5; }
-.labels { fill: var(--ink); font: 600 13.5px var(--text); }
-.labels .sub { fill: var(--soft); font-size: 12.5px; font-weight: 400; }
-.labels .mid { text-anchor: middle; }
-.labels .end { text-anchor: end; }
-
 .more-title { margin-top: 4.5rem; }
 .more { margin-top: 1rem; list-style: none; }
 .more li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: .1rem 3.5rem; padding-block: .8rem; border-top: 1px solid var(--line); }
@@ -192,7 +177,6 @@ footer .links { margin-top: 2rem; }
   .hobbies { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
   .top nav { flex-wrap: wrap; gap: .25rem .95rem; }
   main > section:not(.hero) { padding-block: 3.25rem; }
-  .grid { grid-template-columns: minmax(0, 1fr); gap: 3rem; margin-top: 3.5rem; }
   .more li, .job dl div, .skills div { grid-template-columns: minmax(0, 1fr); }
   .change thead th:first-child { display: none; }
   .change thead th { padding: 0; border: 0; }

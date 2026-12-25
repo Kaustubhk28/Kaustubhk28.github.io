@@ -20,7 +20,6 @@
   <link rel="stylesheet" href="style.css">
   <script src="stars.js" defer></script>
   <script src="sky.js" defer></script>
-  <script src="flow.js" defer></script>
   <script src="skills.js" defer></script>
 </head>
 <body>
@@ -229,42 +228,34 @@
         </figure>
       </article>
 
-      <div class="grid">
-        <article>
-          <figure class="plate">
-            <svg viewBox="0 0 360 220" role="img" aria-label="EventBridge starts a Lambda container each morning. It reads share prices from Alpha Vantage and the subscriber list from DynamoDB, and sends the report through SES.">
-              <g class="lines">
-                <path data-step="1" d="M84 58 178 116"/><path data-step="2" d="M42 124 178 116"/><path data-step="2" d="M126 184 178 116"/><path data-step="3" d="M178 116 298 60"/>
-              </g>
-              <g class="stars">
-                <circle cx="178" cy="116" r="7"/>
-                <circle cx="84" cy="58" r="5"/><circle cx="42" cy="124" r="5"/><circle cx="126" cy="184" r="5"/><circle cx="298" cy="60" r="5"/>
-              </g>
-              <g class="labels">
-                <text x="14" y="28">EventBridge</text><text class="sub" x="14" y="45">starts it each morning</text>
-                <text x="14" y="148">Alpha Vantage</text><text class="sub" x="14" y="164">share prices</text>
-                <text x="140" y="188">DynamoDB</text><text class="sub" x="140" y="204">subscriber list</text>
-                <text x="192" y="130">Lambda, in Docker</text><text class="sub" x="192" y="146">builds the report</text>
-                <text x="346" y="28" class="end">SES</text><text class="sub end" x="346" y="45">emails subscribers</text>
-              </g>
-            </svg>
-          </figure>
-          <h3><a href="https://github.com/Kaustubhk28/Stock-Market-Analysis">Daily stock report</a></h3>
-          <p>Emails subscribers a daily report on 20 large companies, with trends from 7 days to 5 years, moving averages, RSI and Bollinger Bands. It marks each stock as bullish, bearish or stable.</p>
-          <p class="stack">Python, Lambda, ECR, EventBridge, SES, DynamoDB, Docker</p>
-          <p class="links"><a href="https://github.com/Kaustubhk28/Stock-Market-Analysis">Code</a> <a href="https://medium.com/@khedekarskaustubh/automating-stock-market-analysis-reports-with-aws-and-python-adcc482c51a1">How I built it</a></p>
-        </article>
+      <article class="feature">
+        <div>
+          <h3><a href="https://kaustubhk28.github.io/stocks-from-scratch/">Stocks from Scratch</a></h3>
+          <p>Shows beginners how stocks work, using real sales and profit from 20 large companies. Tap a tricky word to see what it means.</p>
+          <ul>
+            <li>Cleans official company filings with SQL in DuckDB. Companies have used five different labels for sales, and some change old numbers years later</li>
+            <li>Turns a price file you download into charts of moving averages, Bollinger Bands and RSI, without uploading it anywhere</li>
+            <li>Replaces a daily email report I ran on five AWS services in 2024. The AWS version now needs two, Lambda and S3, and runs only when I start it</li>
+          </ul>
+          <p class="stack">Python, SQL, DuckDB, JavaScript, Lambda, S3, CloudFormation, GitHub Actions</p>
+          <p class="links"><a href="https://kaustubhk28.github.io/stocks-from-scratch/">Open the page</a> <a href="https://github.com/Kaustubhk28/stocks-from-scratch">Code</a> <a href="https://medium.com/@khedekarskaustubh/automating-stock-market-analysis-reports-with-aws-and-python-adcc482c51a1">How I built the 2024 version</a></p>
+        </div>
+        <figure>
+          <img src="images/stocks-from-scratch.webp" width="1240" height="1461" loading="lazy" alt="NVIDIA’s sales and profit each year from 2008 to 2026. Sales reached $215.9 billion and profit $120.1 billion. A note explains what profit margin means.">
+        </figure>
+      </article>
 
-        <article>
-          <figure class="plate photo">
-            <img src="images/ott-dashboard.webp" width="1064" height="512" loading="lazy" alt="Tableau dashboard of Netflix titles by country, rating, genre and year.">
-          </figure>
+      <article class="feature">
+        <div>
           <h3><a href="https://github.com/Kaustubhk28/OTT-Subscription-Model">OTT subscription database</a></h3>
           <p>A SQL Server database for a streaming service, built by a team of five, with stored procedures, encrypted customer data and a Tableau dashboard.</p>
           <p class="stack">T-SQL, SQL Server, Tableau</p>
-          <p class="links"><a href="https://github.com/Kaustubhk28/OTT-Subscription-Model">Code</a> <a href="https://public.tableau.com/app/profile/kaustubh.khedekar/viz/OTTSubscriptionBasedModel-Netflix/Netflix">Dashboard</a></p>
-        </article>
-      </div>
+          <p class="links"><a href="https://public.tableau.com/app/profile/kaustubh.khedekar/viz/OTTSubscriptionBasedModel-Netflix/Netflix">Open the dashboard</a> <a href="https://github.com/Kaustubhk28/OTT-Subscription-Model">Code</a></p>
+        </div>
+        <figure>
+          <img src="images/ott-dashboard.webp" width="1064" height="512" loading="lazy" alt="Tableau dashboard of Netflix titles by country, rating, genre and year.">
+        </figure>
+      </article>
 
       <h3 class="more-title">Smaller projects</h3>
       <ul class="more">

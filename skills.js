@@ -15,6 +15,7 @@
     "Bridge to Calculus": ["SQL", "Snowflake", "Tableau"],
     "Robokart": ["Python", "JavaScript", "Alteryx", "Power BI"],
     "InterviewTempo": ["Python", "FastAPI", "PostgreSQL", "Redis", "React", "Docker", "GitHub Actions", "Claude API"],
+    "Where did the stars go?": ["Python", "SQL", "DuckDB", "JavaScript", "GitHub Actions"],
     "Gait recovery": ["Python", "SQL", "dbt", "PostgreSQL", "scikit-learn", "Docker", "GitHub Actions"],
     "Wearable pipeline": ["Python", "FastAPI", "Lambda", "EventBridge", "DynamoDB", "S3", "CloudWatch", "Docker"],
     "Every Ball Counts": ["Python", "SQL", "DuckDB", "scikit-learn", "JavaScript", "GitHub Actions"],
@@ -84,7 +85,7 @@
     for (const group of plate.querySelectorAll('.joins')) group.classList.toggle('lit', works.includes(group.dataset.work));
     for (const star of plate.querySelectorAll('.tool')) star.classList.toggle('lit', tool ? star.dataset.tool === tool : lit.has(star.dataset.tool));
     for (const button of picks.children) button.setAttribute('aria-pressed', String(button.textContent === picked && !tool));
-    note.textContent = tool ? `${tool}: ${works.join(', ')}.` : picked ? `${picked}: ${WORK[picked].join(', ')}.` : hint;
+    note.textContent = tool ? `${tool}: ${works.join(', ')}.` : picked ? `${picked}${picked.endsWith('?') ? '' : ':'} ${WORK[picked].join(', ')}.` : hint;
   }
 
   for (const work of Object.keys(WORK)) {

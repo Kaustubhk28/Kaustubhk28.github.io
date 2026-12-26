@@ -8,7 +8,8 @@ The chart at the top shows the real stars above Philadelphia right now, or above
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The page |
+| `index.html` | Every page, each one a section |
+| `pages.js` | Shows one section at a time |
 | `style.css` | The design |
 | `sky.js` | The star chart |
 | `stars.js` | Star positions, brightness and colour, and the constellations |

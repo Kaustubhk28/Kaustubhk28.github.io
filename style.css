@@ -33,15 +33,17 @@ a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 2px; }
 
 .wrap { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
-.skip { position: absolute; left: 1rem; top: -5rem; padding: .6rem 1rem; background: #fff; z-index: 1; }
+.skip { position: absolute; left: 1rem; top: -5rem; padding: .6rem 1rem; background: #fff; z-index: 2; }
 .skip:focus { top: 1rem; }
 
-.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 2rem; padding-block: 1.25rem; }
+/* Stays in view while you scroll. The border image paints the bar and its line across the whole window. */
+.top { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 2rem; padding-block: .8rem; border-image: linear-gradient(#fff calc(100% - 1px), var(--line) 0) fill 0 / / 0 100vw; }
 .name { display: flex; align-items: center; gap: .75rem; color: var(--ink); font: 600 1.1875rem var(--display); text-decoration: none; }
 .name img { border-radius: 50%; background: var(--tint); }
 .top nav { display: flex; gap: 1.75rem; }
 .top nav a { padding-block: .35rem; color: var(--ink); text-decoration: none; }
 .top nav a:hover { text-decoration: underline; }
+.top nav a[aria-current] { background: linear-gradient(var(--night), var(--night)) bottom / 100% 2px no-repeat; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr); gap: 4rem; align-items: center; padding-block: 2.5rem 5.5rem; }
 h1 { font-size: clamp(2.5rem, 1.5rem + 3.6vw, 4rem); line-height: 1.06; letter-spacing: -.012em; }
@@ -63,7 +65,7 @@ h1 { font-size: clamp(2.5rem, 1.5rem + 3.6vw, 4rem); line-height: 1.06; letter-s
 .sky .missing { color: #a3341f; }
 .sky input[type=range] { width: 13rem; min-width: 0; accent-color: var(--night); cursor: ew-resize; }
 
-section[id], [id] > h2 { scroll-margin-top: 1.5rem; }
+section[id], [id] > h2, #education { scroll-margin-top: 6rem; }
 main > section:not(.hero) { padding-block: 4.5rem; border-top: 1px solid var(--line); }
 h2 { font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem); }
 h3 { font-size: 1.375rem; }
@@ -147,6 +149,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .path p + p { margin-top: .75rem; }
 .lesson { max-width: 46rem; margin-top: 2.5rem; font-size: 1.1875rem; }
 
+/* One section at a time. pages.js adds .paged, so without JavaScript everything shows on one long page. */
+[hidden] { display: none !important; }
+.paged[data-page='home'] main > section:not(#home) { display: none; }
+.paged[data-page='finding'] :is(main, footer) { visibility: hidden; }
+.paged main { min-height: 75vh; }
+.paged main > section:not(.hero) { padding-block: 2.5rem 5rem; border-top: 0; }
+.paged main > section { scroll-margin-top: 100vh; }
+[tabindex='-1']:focus { outline: none; }
+
 footer { padding-block: 4.5rem; background: var(--night); color: #dbe3f7; }
 footer h2 { color: #fff; }
 footer a { color: #fff; }
@@ -177,8 +188,11 @@ footer .links { margin-top: 2rem; }
   .path li::before { left: .4375rem; right: auto; top: 1.7rem; bottom: -1.6rem; border: 0; border-left: 1px solid #8ea3d0; }
   .path li::after { top: .35rem; }
   .hobbies { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
-  .top nav { flex-wrap: wrap; gap: .25rem .95rem; }
+  .top { display: contents; }
+  .name { width: min(100% - 2.5rem, 70rem); margin: .9rem auto .2rem; }
+  .top nav { position: sticky; top: 0; z-index: 1; flex-wrap: wrap; justify-content: space-between; gap: 0 .75rem; padding: .3rem 1.25rem; background: #fff; box-shadow: 0 1px 0 var(--line); }
   main > section:not(.hero) { padding-block: 3.25rem; }
+  .paged main > section:not(.hero) { padding-block: 1.75rem 3.5rem; }
   .more li, .job dl div, .skills div { grid-template-columns: minmax(0, 1fr); }
   .change thead th:first-child { display: none; }
   .change thead th { padding: 0; border: 0; }
